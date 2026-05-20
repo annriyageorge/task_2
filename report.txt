@@ -1,0 +1,5 @@
+=== Vulnerability Scan Report ===
+Target: scanme.nmap.org
+Scan Time: 2026-05-20 08:56:50.444151
+
+[OPEN PORT] 22 (SSH)
